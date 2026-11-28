@@ -150,8 +150,8 @@ AS_CASE(["$host_cpu"],
 AM_CONDITIONAL(KEYCODES_PROGS, test "$KEYCODES_PROGS" = "yes")
 
 AS_CASE(["$host_cpu"],
-	[i?86*],   [RESIZECONS_PROGS=yes],
-	[x86_64*], [RESIZECONS_PROGS=yes],
+	[i?86*],   [RESIZECONS_PROGS=no],
+	[x86_64*], [RESIZECONS_PROGS=no],
 	[*],       [RESIZECONS_PROGS=no]
 )
 AM_CONDITIONAL(RESIZECONS_PROGS, test "$RESIZECONS_PROGS" = "yes")
