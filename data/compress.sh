@@ -1,4 +1,4 @@
-#!/bin/sh -eu
+#!/sw/bash/bin/bash -eu
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 COMPRESS="${COMPRESS?A command to compress files is required.}"
